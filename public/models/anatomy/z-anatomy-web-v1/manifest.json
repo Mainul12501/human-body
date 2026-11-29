@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": "z-anatomy-web-v1",
+  "source": {
+    "repository": "https://github.com/nqwrc/3d-anatomy",
+    "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
+  },
+  "licence": "CC-BY-NC-SA-4.0",
+  "commercialUse": false,
+  "attributionPath": "NOTICE",
+  "excluded": [
+    {
+      "path": "nervous.glb",
+      "reason": "Unresolved embedded asset provenance; not published."
+    }
+  ],
+  "assets": [
+    {
+      "path": "skeletal.glb",
+      "bytes": 1863828,
+      "sha256": "c2b70b31ddec4062cbc5ba969fc24ecfed61d00397a0bca795e2701d997200f8",
+      "system": "skeletal",
+      "format": "glb"
+    },
+    {
+      "path": "joints.glb",
+      "bytes": 921960,
+      "sha256": "9fdab1a257652597cf8f0b2ac93d12abc817e8f9a9099b9628e764018490afa2",
+      "system": "joints",
+      "format": "glb"
+    },
+    {
+      "path": "muscular.glb",
+      "bytes": 4503232,
+      "sha256": "f69ed1287f802a2d603d23293e01512bb57ae77ee7cca1d5527ba00496e51de2",
+      "system": "muscular",
+      "format": "glb"
+    },
+    {
+      "path": "cardiovascular.glb",
+      "bytes": 5614112,
+      "sha256": "bc94c7b8eb1712f18ee461e064140e54aa817f3614e0f56a45b00e2a829cfb59",
+      "system": "cardiovascular",
+      "format": "glb"
+    },
+    {
+      "path": "lymphatic.glb",
+      "bytes": 419488,
+      "sha256": "718cac2b26ad752224cc8a11b2d5bf733fb523b75d9614822a24af7d19202756",
+      "system": "lymphatic",
+      "format": "glb"
+    },
+    {
+      "path": "visceral.glb",
+      "bytes": 1844996,
+      "sha256": "b21a0f34b3da1bb0b6a9a6ae71d16ffbc036beb504944af2422d4b91a9317fe5",
+      "system": "visceral",
+      "format": "glb"
+    }
+  ]
+}
